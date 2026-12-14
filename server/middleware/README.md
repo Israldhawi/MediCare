@@ -1,0 +1,1 @@
+Add middleware here for authentication, authorization, validation, and centralized error handling as the project expands.
