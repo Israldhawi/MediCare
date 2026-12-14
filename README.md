@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MediCare Clinic Appointment System
 
 Full-stack application using React, Express, MongoDB, and Mongoose.
@@ -94,3 +95,6 @@ cd client
 npm test
 npm run build
 ```
+=======
+# MediCare
+>>>>>>> 6da66f6386a03121d106e2fad19c5e8a3a26d249
